@@ -20,6 +20,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   `set_camera_view()`, `interval_info()`, `save_screenshot()` and `export_html()`, new arguments of
   `Viewer.set_layer()` and the `other_vars` argument of `gs.view3d()` (#151)
 
+### Fixed
+- `correlation_matrix_plot()` with `lower_matrix=True` wrote the wrong names under the columns: the x labels were shifted by one, so a cell could be labelled with a variable and itself. The labels now follow the data
+
 ## [1.2.0] - 2025-06-25
 
 ### Major Updates
